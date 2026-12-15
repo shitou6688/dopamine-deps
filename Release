@@ -1,0 +1,12 @@
+Origin: Dopamine Essential Deps
+Label: Dopamine Essential Deps
+Suite: stable
+Codename: stable
+Architectures: iphoneos-arm64 iphoneos-arm64e
+Components: main
+Description: Offline-friendly essential Dopamine tweak dependencies
+Date: Tue, 15 Dec 2026 07:17:43 +0000
+MD5Sum:
+ d07d8d91e93e3b1dc2bd56a7c184d52a             4477 Packages
+ 452f37e4de4fd368b57c5a6bbc6facd7             1684 Packages.xz
+ 05c5f7bb93e54b16b3a609652afabdda             1738 Packages.gz
