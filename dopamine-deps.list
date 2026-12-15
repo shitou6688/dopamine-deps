@@ -1,0 +1,2 @@
+deb [trusted=yes] https://raw.githubusercontent.com/shitou6688/dopamine-deps/main/ ./
+deb [trusted=yes] https://cdn.jsdelivr.net/gh/shitou6688/dopamine-deps@main/ ./
