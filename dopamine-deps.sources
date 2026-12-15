@@ -1,0 +1,9 @@
+Types: deb
+URIs: https://raw.githubusercontent.com/shitou6688/dopamine-deps/main/
+Suites: ./
+Trusted: yes
+
+Types: deb
+URIs: https://cdn.jsdelivr.net/gh/shitou6688/dopamine-deps@main/
+Suites: ./
+Trusted: yes
